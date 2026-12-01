@@ -13,8 +13,8 @@
 
 ## Blog Posts
 
- **Blog Post 1 :** [Type Hierarchy](./type-hierarchy.md)
- **Blog Post 2 :** [Type Narrowing](./type-narrowing.md)
+ - **Blog Post 1 :** [Type Hierarchy](./type-hierarchy.md)
+ - **Blog Post 2 :** [Type Narrowing](./type-narrowing.md)
 
 ## Technologies Used
 
